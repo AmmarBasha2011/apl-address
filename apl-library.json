@@ -1,0 +1,20 @@
+{
+  "name": "address",
+  "package": "address-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة address للغة APL",
+  "description": "مكتبة address للغة APL. كلمات عربية للغة APL تلف حزمة address.",
+  "entry": "address_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "address-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "address"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-address"
+}
